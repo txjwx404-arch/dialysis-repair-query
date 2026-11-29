@@ -4,12 +4,12 @@
 
 ## 数据
 
-- 版本：v1.14（2026-11-22），共 5,210 条
+- 版本：v1.21（2026-11-29），共 5,270 条
   - 故障代码 2,669 条
-  - 部件与阀号 607 条
-  - 关键数值 1,466 条
-  - 流程与主题 468 条
-- 品牌：Fresenius、Nikkiso、Nipro、B. Braun、Gambro、Baxter、NxStage、通用（CRRT），共 8 个
+  - 部件与阀号 639 条
+  - 关键数值 1,470 条
+  - 流程与主题 492 条
+- 品牌：Fresenius、Nikkiso、Nipro、B. Braun、Gambro、Baxter、NxStage、Outset Medical、Toray、通用（CRRT），共 10 个
 
 ## 用法
 
